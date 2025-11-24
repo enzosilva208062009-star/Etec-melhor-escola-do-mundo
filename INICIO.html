@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doceria Ana Maria</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: rgb(254, 252, 245);
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: rgb(215, 120, 57);
+      padding: 10px 40px;
+      height: 80px;
+      border-bottom: 5px solid rgb(164, 117, 81);
+    }
+    header .logo img {
+      width: 100px;
+      height: auto;
+    }
+    nav a {
+      color: rgb(255, 255, 255);
+      margin-left: 30px;
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: rgb(145, 99, 70);
+    }
+    .cabecalho {
+      background-color: rgb(244, 216, 189);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      padding: 40px;
+      border-bottom: 10px solid rgb(164, 117, 81);
+    }
+    .cabecalho-text {
+      max-width: 500px;
+    }
+    .cabecalho-text h1 {
+      font-size: 42px;
+      color: rgb(91, 44, 26);
+      margin-bottom: 15px;
+    }
+    .cabecalho-text p {
+      font-size: 18px;
+      color: rgb(91, 44, 26);
+    }
+    .chef-img {
+      width: 240px;
+      transform: scaleX(-1);
+    }
+    .mapa {
+      width: 100%;
+      height: 320px;
+      margin-top: 40px;
+      border-top: 8px solid rgb(164, 117, 81);
+      border-bottom: 8px solid rgb(164, 117, 81);
+    }
+    .depoimentos {
+      margin: 50px auto;
+      max-width: 900px;
+      text-align: center;
+      padding: 20px;
+    }
+    .depoimentos h2 {
+      color: rgb(91, 44, 26);
+      font-size: 32px;
+      margin-bottom: 25px;
+    }
+    .cards-depoimentos {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .card {
+      background-color: rgb(244, 216, 189);
+      padding: 20px;
+      border-radius: 10px;
+      width: 260px;
+      border: 3px solid rgb(164, 117, 81);
+      color: rgb(91, 44, 26);
+      font-size: 15px;
+      box-shadow: 0px 2px 4px rgb(217, 217, 217);
+    }
+    footer {
+      background-color: rgb(244, 237, 228);
+      color: rgb(91, 44, 26);
+      padding: 40px 60px 10px;
+      margin-top: auto;
+    }
+    footer a {
+      color: inherit;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="logo">
+    <img src="/Logo/bolinho (1).png" alt="Logo">
+  </div>
+  <nav>
+    <a href="INICIO.html">Ínicio</a>
+    <a href="MENU.html">Menu</a>
+    <a href="HiSTORIA.html">Nossa História</a>
+  </nav>
+</header>
+
+<section class="cabecalho">
+  <div class="cabecalho-text">
+  <h1>Bem-vindo à Doceria Ana Maria!</h1>
+    <p>Doces artes anais feitos com carinho, receitas únicas e sabores que aquecem o coração. Encomende já!</p>
+  </div>
+
+  <img src="/Imagens/chef.png"  class="chef-img">
+</section>
+
+<iframe 
+  class="mapa"
+  src="https://encurtador.com.br/OOzY"
+  loading="lazy">
+</iframe>
+
+<section class="depoimentos">
+  <h2>O que nossos clientes dizem</h2>
+  <div class="cards-depoimentos">
+    <div class="card">
+      ⭐⭐⭐⭐⭐<br><br>
+      “Bolos maravilhosos! Atendimento impecável.”<br>— Devid(Escrito da Forma Correta)
+    </div>
+    <div class="card">
+      ⭐⭐⭐⭐⭐<br><br>
+      “Comprei para uma festa e todos amaram!”<br>— Felps
+    </div>
+    <div class="card">
+      ⭐⭐⭐⭐⭐<br><br>
+      “Doces fresquinhos e sabor único. Recomendo demais!”<br>— Tomador de Toddynho
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>Doceria Ana Maria — Faça seu pedido: (14) 6924-6924</div>
+  <div>Endereço: Rua das Brincadeiras Gostosas, 666 • Seg–Sáb: 09:00–20:00 • Dom: 09:00–12:00</div>
+  <div>Siga-nos no Instagram: <a href="#">@doceriaanamaria</a></div>
+</footer>
+
+</body>
+</html>
